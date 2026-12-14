@@ -1,1 +1,1 @@
-# prismia-lunaris-releases
+# prismia-luna-releases
